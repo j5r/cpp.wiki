@@ -1,6 +1,6 @@
-Welcome to the cpp wiki!
-
 # Class Matrix (file matrix.cpp)
+
+This library is currently being created. Take a look at the [progress](https://github.com/j5r/cpp/projects/1?fullscreen=true).
 
 ## Model
 
