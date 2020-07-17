@@ -2,14 +2,29 @@ Welcome to the cpp wiki!
 
 # Class Matrix (file matrix.cpp)
 
+## Model
+
+Here I put  the model of the class **Matrix**.
+
 `Template: <T>`
 
 Attributes | Type | 
 -----------| ---- | 
-nrows | int | _add |
-ncols | int |_sub
-myself | **T | _smult
-isdestroyed | bool | _sdiv
+nrows | int | 
+ncols | int |
+myself | **T |
+isdestroyed | bool | 
+
+
+
+
+
+
+## Dynamic Methods: an overview
+
+The following table summarizes the dynamic methods of the class **Matrix**. I will describe them better in another page.
+The methods that starts with an underscore "`_`" changes the matrix itself. So, be carefull at using them. An exception is the method
+`set(i,j,v)` that also changes the matrix. The other methods do not affect the matrix, but return a copy.
 
 
 Dynamic Methods | Short description | Signature 1 | Signature 2 
