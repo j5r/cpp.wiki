@@ -33,11 +33,11 @@ _add | Add a matrix/scalar to itself | **m**: Matrix | **s**: int,float,double
 _sub | Subtract a matrix/scalar to itself | **m**: Matrix | **s**: int,float,double
 _smult | Scale itself by a scalar value | **s**: int,float,double
 _sdiv | Divides itself by a scalar value| **s**: int,float,double
-_zeros | Fills itself with zero
-_eye | Fills itself with zero, and ones on the main diagonal
-_ones | Fills itself with ones,
-print | Prints the first and last 3 columns and rows
-printfull | Prints all entries of the matrix 
+_zeros | Fills itself with zero | None
+_eye | Fills itself with zero, and ones on the main diagonal | None
+_ones | Fills itself with ones | None
+print | Prints the first and last 3 columns and rows | None
+printfull | Prints all entries of the matrix | None
 printrows | Prints the specified rows | **start,end,step=1**: int
 printcols | Prints the specified columns |**start,end,step=1**: int
 get | Gets the specified entry | **i,j**: int
