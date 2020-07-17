@@ -53,5 +53,5 @@ copy | Returns a copy | _**void**_
 diag | Retunrs the diagonal into a matrix | **d=0**: int
 transpose | Returns the transposed matrix | _**void**_
 _load | Loads the matrix from a file | **fn**: string
-_save | Saves the matrix into a file | **fn**: string
+save | Saves the matrix into a file | **fn**: string
 inverse | Returns the inverse | _**void**_
